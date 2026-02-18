@@ -1,0 +1,28 @@
+{
+  "cities": [
+    {
+      "cityName": "Montemor-o-Novo",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2026-02-16T20:49:04.775Z",
+      "notes": "todo",
+      "position": {
+        "lat": "38.74158724690679",
+        "lng": "-8.393438283424763"
+      },
+      "id": 1
+    },
+    {
+      "cityName": "Ljubljana",
+      "country": "Slovenia",
+      "emoji": "🇸🇮",
+      "date": "2026-02-18T00:35:33.743Z",
+      "notes": "Todo someday",
+      "position": {
+        "lat": "45.9965945087196",
+        "lng": "14.633582437966199"
+      },
+      "id": 2
+    }
+  ]
+}
