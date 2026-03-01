@@ -23,6 +23,18 @@
         "lng": "14.633582437966199"
       },
       "id": 2
+    },
+    {
+      "cityName": "San Sebastian de los Reyes",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-03-01T03:18:09.907Z",
+      "notes": "t",
+      "position": {
+        "lat": "40.583906551077554",
+        "lng": "-3.5375493717573967"
+      },
+      "id": 3
     }
   ]
 }
